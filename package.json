@@ -1,0 +1,52 @@
+{
+  "name": "telemedicine-backend",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js backend for a telemedicine app with REST, Socket.IO, MongoDB, JWT auth, notifications, chat, and WebRTC signaling.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed:admin": "node src/scripts/seedAdmin.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "keywords": [
+    "telemedicine",
+    "express",
+    "mongodb",
+    "socket.io",
+    "webrtc"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.4.1",
+    "firebase-admin": "^13.0.2",
+    "helmet": "^8.0.0",
+    "hpp": "^0.2.3",
+    "http-status": "^1.8.1",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.0",
+    "socket.io": "^4.8.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.18.0",
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
